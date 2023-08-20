@@ -19,3 +19,5 @@ Use brew to simplify the installation process.
 
 10. `brew test circos` --> should find circos.png made in `/opt/homebrew/Cellar/circos/0.69-9/libexec/example`
 
+![circos](https://github.com/arunprasanna83/install_circos/assets/8190303/b27dcfee-f511-44d5-9001-71e322709420)
+
